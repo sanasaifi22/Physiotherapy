@@ -1,7 +1,8 @@
 
 import React, { useState } from "react";
-import profilephoto from "../assets/profilephoto.jpg";
-import dropdown_icon from "../assets/dropdown_icon.jpg";
+// import profilephoto from "../assets/profilephoto.jpg";
+import profilephoto from "../context/assets/profilephoto.jpg";
+import dropdown_icon from "../context/assets/dropdown_icon.jpg";
 import { Link, useNavigate, useLocation } from "react-router-dom";
 import { FaBars, FaTimes } from "react-icons/fa";
 

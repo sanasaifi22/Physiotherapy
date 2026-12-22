@@ -1,6 +1,6 @@
 
 import React, { useState } from "react";
-import ContactImage from "../assets/ContactImage.jpg";
+import ContactImage from "../context/assets/ContactImage.jpg";
 import Footer from "../Components/Footer";
 
 const ContactImage1 = () => {

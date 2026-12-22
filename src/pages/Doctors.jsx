@@ -1,6 +1,7 @@
 
 import React from "react";
-import { Doctor } from "../assets/assets";
+// import { Doctor } from "../assets/assets";
+import { Doctor } from "../context/assets/assets.js";
 import { useNavigate } from "react-router-dom";
 import Footer from "../Components/Footer";
 const Doctors = () => {

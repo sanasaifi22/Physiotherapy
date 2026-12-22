@@ -2,30 +2,29 @@
 import React from "react";
 import { Link } from "react-router-dom";
 
-import profile from "../assets/profile.jpg";
-import jointpain from "../assets/jointpain.jpg";
-import Neckpain from "../assets/Neckpain.jpg";
-import posture from "../assets/posture.jpg";
-import physical from "../assets/physical.jpg";
-import sports from "../assets/sports.jpg";
-import Backpain from "../assets/Backpain.jpg";
+import profile from "../context/assets/profile.jpg";
+import jointpain from "../context/assets/jointpain.jpg";
+import Neckpain from "../context/assets/Neckpain.jpg";
+import posture from "../context/assets/posture.jpg";
+import physical from "../context/assets/physical.jpg";
+import sports from "../context/assets/sports.jpg";
+import Backpain from "../context/assets/Backpain.jpg";
 
-import ManualTherapy from "../assets/ManualTherapy.jpg";
-import ExerciseTherapy from "../assets/ExerciseTherapy.jpg";
-import ElectroThearpy from "../assets/ElectroThearpy.jpg";
-import PostureCorrection from "../assets/PostureCorrection.jpg";
+import ManualTherapy from "../context/assets/ManualTherapy.jpg";
+import ExerciseTherapy from "../context/assets/ExerciseTherapy.jpg";
+import ElectroThearpy from "../context/assets/ElectroThearpy.jpg";
+import PostureCorrection from "../context/assets/PostureCorrection.jpg";
 
-import physsiotheraist from "../assets/physsiotheraist.jpg";
-import physiotherapist2 from "../assets/physiotherapist2.jpg";
-import physiotherapist3 from "../assets/physiotherapist3.jpg";
+import physsiotheraist from "../context/assets/physsiotheraist.jpg";
+import physiotherapist2 from "../context/assets/physiotherapist2.jpg";
+import physiotherapist3 from "../context/assets/physiotherapist3.jpg";
 
-import Aboutus1 from "../assets/Aboutus1.jpg";
-import star from "../assets/star.jpg";
+import aboutus from "../context/assets/aboutus.jpg";
+import star from "../context/assets/star.jpg";
 
 import Footer from "../Components/Footer";
 
 const Home = () => {
-
   // OUR SERVICES
   const services = [
     {
@@ -138,7 +137,7 @@ const Home = () => {
   return (
     <div className="w-full overflow-hidden bg-white">
 
-      {/* 1. HERO SECTION */}
+      {/* HERO SECTION */}
       <section className="relative flex min-h-[500px] md:min-h-[600px] items-center">
 
         <img
@@ -187,7 +186,7 @@ const Home = () => {
         </div>
       </section>
 
-      {/* 2. ABOUT OUR CENTER */}
+      {/* ABOUT OUR CENTER */}
       <section className="py-12 sm:py-16 lg:py-20 px-4 sm:px-6 lg:px-10">
 
         <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-center">
@@ -224,20 +223,18 @@ const Home = () => {
           </div>
 
           <div>
-
             <img
-              src={Aboutus1}
-              alt="Our physiotherapy center"
+              src={aboutus}
+              alt="Physiotherapy clinic facilities"
               loading="lazy"
-              className="w-full h-64 sm:h-80 md:h-[380px] object-cover rounded-2xl shadow-lg"
+              className="w-full h-64 sm:h-80 md:h-[350px] object-cover rounded-xl"
             />
-
           </div>
 
         </div>
       </section>
 
-      {/* 3. OUR SERVICES */}
+      {/* OUR SERVICES */}
       <section className="py-12 sm:py-16 lg:py-20 px-4 sm:px-6 lg:px-10 bg-gray-50">
 
         <div className="max-w-7xl mx-auto">
@@ -261,7 +258,6 @@ const Home = () => {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6 lg:gap-7">
 
             {services.map((service, index) => (
-
               <div
                 key={index}
                 className="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition duration-300"
@@ -285,16 +281,14 @@ const Home = () => {
                   </p>
 
                 </div>
-
               </div>
-
             ))}
 
           </div>
         </div>
       </section>
 
-      {/* 4. TREATMENT APPROACHES */}
+      {/* TREATMENT APPROACHES */}
       <section className="py-12 sm:py-16 lg:py-20 px-4 sm:px-6 lg:px-10 bg-white">
 
         <div className="max-w-7xl mx-auto">
@@ -318,7 +312,6 @@ const Home = () => {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6 mt-10">
 
             {approaches.map((item, index) => (
-
               <div
                 key={index}
                 className="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300"
@@ -342,16 +335,14 @@ const Home = () => {
                   </p>
 
                 </div>
-
               </div>
-
             ))}
 
           </div>
         </div>
       </section>
 
-      {/* 5. MEET OUR EXPERTS */}
+      {/* MEET OUR EXPERTS */}
       <section className="bg-gray-50 py-12 sm:py-16 lg:py-20 px-4 sm:px-6 lg:px-10">
 
         <div className="max-w-7xl mx-auto">
@@ -376,7 +367,6 @@ const Home = () => {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 mt-10 max-w-6xl mx-auto">
 
             {experts.map((expert, index) => (
-
               <div
                 key={index}
                 className="bg-white rounded-2xl p-6 text-center shadow-md hover:shadow-xl transition duration-300"
@@ -402,14 +392,13 @@ const Home = () => {
                 </p>
 
               </div>
-
             ))}
 
           </div>
         </div>
       </section>
 
-      {/* 6. WHAT OUR PATIENTS SAY */}
+      {/* PATIENT TESTIMONIALS */}
       <section className="py-12 sm:py-16 lg:py-20 px-4 sm:px-6 lg:px-10 bg-violet-50">
 
         <div className="max-w-7xl mx-auto">
@@ -433,34 +422,28 @@ const Home = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
 
             {testimonials.map((item, index) => (
-
               <div
                 key={index}
                 className="bg-white p-6 sm:p-7 rounded-2xl shadow-md hover:shadow-xl transition duration-300"
               >
 
-                {/* STAR RATING */}
                 <div className="flex items-center gap-1 mb-5">
 
                   {[1, 2, 3, 4, 5].map((rating) => (
-
                     <img
                       key={rating}
                       src={star}
                       alt=""
                       className="w-5 h-5 object-contain"
                     />
-
                   ))}
 
                 </div>
 
-                {/* REVIEW */}
                 <p className="text-gray-600 leading-7 text-sm sm:text-base">
                   "{item.review}"
                 </p>
 
-                {/* PATIENT DETAILS */}
                 <div className="border-t border-gray-100 mt-6 pt-5 flex items-center gap-3">
 
                   <div className="w-11 h-11 rounded-full bg-violet-100 text-violet-700 flex items-center justify-center font-bold">
@@ -478,18 +461,15 @@ const Home = () => {
                     </p>
 
                   </div>
-
                 </div>
-
               </div>
-
             ))}
 
           </div>
         </div>
       </section>
 
-      {/* 7. OUR FACILITIES */}
+      {/* OUR FACILITIES */}
       <section className="bg-violet-50 py-12 sm:py-16 lg:py-20 px-4 sm:px-6 lg:px-10">
 
         <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-center">
@@ -532,24 +512,22 @@ const Home = () => {
               </li>
 
             </ul>
-
           </div>
 
           <div className="bg-white rounded-2xl p-3 sm:p-4 shadow-lg">
 
             <img
-              src={Aboutus1}
+              src={aboutus}
               alt="Physiotherapy clinic facilities"
               loading="lazy"
               className="w-full h-64 sm:h-80 md:h-[350px] object-cover rounded-xl"
             />
 
           </div>
-
         </div>
       </section>
 
-      {/* 8. APPOINTMENT CTA */}
+      {/* APPOINTMENT CTA */}
       <section className="bg-violet-800 text-white text-center px-5 sm:px-8 py-12 sm:py-16 md:py-20">
 
         <div className="max-w-3xl mx-auto">
@@ -583,7 +561,7 @@ const Home = () => {
         </div>
       </section>
 
-      {/* 9. FOOTER */}
+      {/* FOOTER */}
       <Footer />
 
     </div>

@@ -1,11 +1,10 @@
 
 import React, { useContext, useEffect, useState } from "react";
 import { useNavigate, useParams, Link } from "react-router-dom";
-
-import images from "../assets/images.jpg";
-import security from "../assets/security.png";
-import { securityIcons } from "../assets/assets";
-import Appointments from "../assets/Appointments.mp4";
+import images from "../context/assets/images.jpg";
+import security from "../context/assets/security.png";
+import { securityIcons } from "../context/assets/assets";
+import Appointments from "../context/assets/Appointments.mp4";
 
 import Footer from "../Components/Footer";
 import { AppContext } from "../context/AppContext";
